@@ -1,0 +1,15 @@
+name = "ecoswap-backend"
+main = "src/index.ts"
+compatibility_date = "2026-04-21"
+
+[observability]
+enabled = true
+
+upload_source_maps = true
+
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ecoswap-db"
+database_id = "134e1b71-cdd5-4cb6-a3ba-2f97ad6d2142"

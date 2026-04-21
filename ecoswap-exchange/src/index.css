@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* EcoSwap Design System */
+    --background: 120 5% 97%;       /* Bone white #F8F9FA */
+    --foreground: 140 35% 15%;      /* Dark forest text */
+
+    --card: 0 0% 100%;
+    --card-foreground: 140 35% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 35% 15%;
+
+    --primary: 114 38% 25%;         /* Verde Bosque #2D5A27 */
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 120 5% 95%;
+    --secondary-foreground: 140 35% 15%;
+
+    --muted: 120 5% 92%;
+    --muted-foreground: 120 5% 45%;
+
+    --accent: 18 55% 59%;           /* Terracota #D27D59 */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 120 8% 88%;
+    --input: 120 8% 88%;
+    --ring: 114 38% 25%;
+
+    --radius: 1rem;
+
+    /* Custom tokens */
+    --success: 142 60% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 10%;
+    --eco-gradient: linear-gradient(135deg, hsl(114 38% 25%), hsl(140 40% 35%));
+    --accent-gradient: linear-gradient(135deg, hsl(18 55% 59%), hsl(25 70% 55%));
+    --shadow-card: 0 2px 12px -4px hsl(140 35% 15% / 0.08);
+    --shadow-elevated: 0 8px 30px -8px hsl(140 35% 15% / 0.12);
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 140 35% 15%;
+    --sidebar-primary: 114 38% 25%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 120 5% 95%;
+    --sidebar-accent-foreground: 140 35% 15%;
+    --sidebar-border: 120 8% 90%;
+    --sidebar-ring: 114 38% 25%;
+  }
+
+  .dark {
+    --background: 140 15% 8%;
+    --foreground: 120 5% 92%;
+    --card: 140 12% 11%;
+    --card-foreground: 120 5% 92%;
+    --popover: 140 12% 11%;
+    --popover-foreground: 120 5% 92%;
+    --primary: 120 45% 45%;
+    --primary-foreground: 140 15% 8%;
+    --secondary: 140 10% 16%;
+    --secondary-foreground: 120 5% 92%;
+    --muted: 140 10% 16%;
+    --muted-foreground: 120 5% 55%;
+    --accent: 18 55% 59%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 140 10% 20%;
+    --input: 140 10% 20%;
+    --ring: 120 45% 45%;
+    --sidebar-background: 140 12% 10%;
+    --sidebar-foreground: 120 5% 92%;
+    --sidebar-primary: 120 45% 45%;
+    --sidebar-primary-foreground: 140 15% 8%;
+    --sidebar-accent: 140 10% 16%;
+    --sidebar-accent-foreground: 120 5% 92%;
+    --sidebar-border: 140 10% 18%;
+    --sidebar-ring: 120 45% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .eco-gradient {
+    background: var(--eco-gradient);
+  }
+  .accent-gradient {
+    background: var(--accent-gradient);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+}
